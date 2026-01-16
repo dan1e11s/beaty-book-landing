@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeautyBook - SaaS сервис для онлайн-записи</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css"> <!-- Assuming SCSS compilation output -->
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">BeautyBook</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#features" class="nav__link">Преимущества</a></li>
+                    <li class="nav__item"><a href="#how-it-works" class="nav__link">Как это работает</a></li>
+                    <li class="nav__item"><a href="#pricing" class="nav__link">Тарифы</a></li>
+                    <li class="nav__item"><a href="#reviews" class="nav__link">Отзывы</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <a href="#" class="btn btn-secondary">Войти</a>
+                <a href="#" class="btn btn-primary">Попробовать бесплатно</a>
+            </div>
+            <button class="burger-btn" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Управляйте записью клиентов легко и эффективно</h1>
+                    <p class="hero__description">Автоматизируйте рутину, уменьшите неявки и увеличьте прибыль вашего
+                        салона красоты с BeautyBook.</p>
+                    <div class="hero__buttons">
+                        <a href="#" class="btn btn-primary">Начать бесплатно</a>
+                        <a href="#" class="btn btn-secondary">Узнать больше</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="assets/images/hero_bg_1768546151421.png" alt="Салон красоты"
+                        style="border-radius: 12px; height: 400px; width: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem & Solution Section -->
+        <section class="section problem-solution">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Забудьте о хаосе в расписании</h2>
+                    <p class="section-subtitle">Бумажные журналы и бесконечные звонки отнимают время. BeautyBook берет
+                        рутину на себя.</p>
+                </div>
+                <div class="problem-solution__grid">
+                    <div class="problem-card">
+                        <div class="problem-card__icon icon-cross"></div>
+                        <h3>Потеря клиентов</h3>
+                        <p>Клиенты не могут дозвониться или забывают о записи.</p>
+                    </div>
+                    <div class="solution-card">
+                        <div class="solution-card__icon icon-check"></div>
+                        <h3>Онлайн-запись 24/7</h3>
+                        <p>Клиенты записываются сами в любое удобное время, даже ночью.</p>
+                    </div>
+                    <!-- More cards can be added here conceptually, keeping it simple for now -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Features (Advantages) Section -->
+        <section id="features" class="section features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Почему выбирают BeautyBook</h2>
+                </div>
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">📅</div>
+                        <h3>Электронный журнал</h3>
+                        <p>Удобное расписание для всех мастеров в одном окне.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">🔔</div>
+                        <h3>SMS-напоминания</h3>
+                        <p>Автоматические уведомления снижают неявки на 30%.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">📊</div>
+                        <h3>Аналитика</h3>
+                        <p>Отчеты по доходам, клиентам и услугам в пару кликов.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">📱</div>
+                        <h3>Мобильное приложение</h3>
+                        <p>Управляйте бизнесом со смартфона, где бы вы ни были.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="section how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Как это работает</h2>
+                </div>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__number">01</div>
+                        <h3>Настройка</h3>
+                        <p>Добавьте мастеров и услуги за 15 минут.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">02</div>
+                        <h3>Ссылка</h3>
+                        <p>Разместите ссылку на запись в соцсетях.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">03</div>
+                        <h3>Результат</h3>
+                        <p>Получайте новые записи и уведомления.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interface Section -->
+        <section class="section interface">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Интуитивно понятный интерфейс</h2>
+                    <p class="section-subtitle">Мы сделали всё, чтобы вы не тратили время на обучение.</p>
+                </div>
+                <div class="interface__screenshot">
+                    <img src="assets/images/app_interface_mockup_1768546167706.png" alt="Интерфейс BeautyBook"
+                        style="width: 100%; display: block;">
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="section pricing">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Простые тарифы</h2>
+                    <p class="section-subtitle">Платите только за то, что вам нужно. 14 дней бесплатно.</p>
+                </div>
+                <div class="pricing__grid">
+                    <div class="pricing-card">
+                        <h3>Старт</h3>
+                        <div class="price">0 ₽<span>/мес</span></div>
+                        <ul class="pricing-features">
+                            <li>1 мастер</li>
+                            <li>Онлайн-запись</li>
+                            <li>До 50 записей в месяц</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary btn-full">Попробовать</a>
+                    </div>
+                    <div class="pricing-card pricing-card--popular">
+                        <div class="badge">Популярный</div>
+                        <h3>Бизнес</h3>
+                        <div class="price">990 ₽<span>/мес</span></div>
+                        <ul class="pricing-features">
+                            <li>До 5 мастеров</li>
+                            <li>SMS-напоминания</li>
+                            <li>Аналитика</li>
+                            <li>Безлимитные записи</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-full">Выбрать</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>PRO</h3>
+                        <div class="price">2490 ₽<span>/мес</span></div>
+                        <ul class="pricing-features">
+                            <li>Безлимит мастеров</li>
+                            <li>Расчет зарплат</li>
+                            <li>Складской учет</li>
+                            <li>Персональный менеджер</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary btn-full">Попробовать</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <!-- Reviews Section -->
+        <section id="reviews" class="section reviews">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Отзывы клиентов</h2>
+                </div>
+
+                <div class="reviews__slider-container">
+                    <button class="slider-arrow slider-arrow--prev" aria-label="Назад">←</button>
+
+                    <div class="reviews__track">
+                        <div class="review-card">
+                            <p class="review-text">«Отличный сервис! Перестала тратить время на переписки в WhatsApp.
+                                Клиенты в восторге. Запись заполнилась на неделю вперед.»</p>
+                            <div class="review-author">
+                                <img src="assets/images/avatar_woman_1_1768546179870.png" alt="Анна Петрова"
+                                    class="review-avatar">
+                                <div>
+                                    <h4>Анна Петрова</h4>
+                                    <span>Мастер маникюра</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <p class="review-text">«Удобно следить за загрузкой мастеров. Выручка выросла на 20% в
+                                первый месяц. Очень понятный интерфейс, разобрались за час.»</p>
+                            <div class="review-author">
+                                <img src="assets/images/avatar_man_1_1768546193721.png" alt="Олег Смирнов"
+                                    class="review-avatar">
+                                <div>
+                                    <h4>Олег Смирнов</h4>
+                                    <span>Владелец барбершопа</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <p class="review-text">«Лучшее решение для малого бизнеса. Техподдержка отвечает мгновенно,
+                                а функционал покрывает все наши нужды.»</p>
+                            <div class="review-author">
+                                <img src="assets/images/avatar_woman_2_1768546213583.png" alt="Елена Васильева"
+                                    class="review-avatar">
+                                <div>
+                                    <h4>Елена Васильева</h4>
+                                    <span>Косметолог</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-card">
+                            <p class="review-text">«Клиенты теперь сами записываются, я только получаю уведомления.
+                                Свободное время трачу на развитие навыков.»</p>
+                            <div class="review-author">
+                                <img src="assets/images/avatar_woman_1_1768546179870.png" alt="Мария Иванова"
+                                    class="review-avatar">
+                                <div>
+                                    <h4>Мария Иванова</h4>
+                                    <span>Стилист</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="slider-arrow slider-arrow--next" aria-label="Вперед">→</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta">
+            <div class="container">
+                <div class="cta__content">
+                    <h2 class="cta__title">Готовы автоматизировать свой бизнес?</h2>
+                    <p class="cta__description">Попробуйте BeautyBook бесплатно 14 дней. Карта не требуется.</p>
+                    <a href="#" class="btn btn-primary btn-large">Начать бесплатно</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 BeautyBook. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

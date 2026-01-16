@@ -1,0 +1,105 @@
+.reviews {
+    position: relative;
+
+    &__slider-container {
+        position: relative;
+        padding: 0 40px; // Space for arrows
+    }
+
+    &__track {
+        display: flex;
+        gap: 32px;
+        overflow-x: auto;
+        scroll-behavior: smooth;
+        padding: 20px 4px; // Bottom padding for shadows
+        -ms-overflow-style: none;
+        /* IE and Edge */
+        scrollbar-width: none;
+        /* Firefox */
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+    }
+
+    .review-card {
+        background: $background-alt;
+        padding: 32px;
+        border-radius: 16px;
+        min-width: 300px;
+        flex: 0 0 auto;
+        width: 300px;
+
+        @media (min-width: $tablet) {
+            width: 400px;
+        }
+
+        .review-text {
+            font-size: 1.125rem;
+            font-style: italic;
+            color: $text-color;
+            margin-bottom: 24px;
+            line-height: 1.6;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+
+            .review-avatar {
+                width: 48px;
+                height: 48px;
+                border-radius: 50%;
+                object-fit: cover;
+                background-color: #ddd;
+            }
+
+            h4 {
+                font-weight: 600;
+                font-size: 1rem;
+                margin-bottom: 4px;
+            }
+
+            span {
+                font-size: 0.875rem;
+                color: $text-light;
+            }
+        }
+    }
+
+    // Navigation Arrows
+    .slider-arrow {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: white;
+        border: 1px solid $border-color;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+        transition: all 0.2s ease;
+        font-size: 1.2rem;
+        color: $primary-color;
+
+        &:hover {
+            background: $primary-color;
+            color: white;
+            border-color: $primary-color;
+        }
+
+        &--prev {
+            left: 0;
+        }
+
+        &--next {
+            right: 0;
+        }
+    }
+}

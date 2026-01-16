@@ -1,0 +1,63 @@
+@import 'variables';
+@import 'reset';
+@import 'components';
+@import 'header';
+@import 'hero';
+@import 'features';
+@import 'interface';
+@import 'pricing';
+@import 'reviews';
+@import 'cta';
+@import 'footer';
+
+.container {
+    max-width: $container-width;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+// Utility classes
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-align: center;
+    transition: all 0.3s ease;
+
+    &-primary {
+        background-color: $primary-color;
+        color: white;
+
+        &:hover {
+            background-color: $primary-hover;
+        }
+    }
+
+    &-secondary {
+        background-color: white;
+        color: $primary-color;
+        border: 1px solid $primary-color;
+
+        &:hover {
+            background-color: $background-alt;
+        }
+    }
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.125rem;
+    color: $text-light;
+    text-align: center;
+    margin-bottom: 3rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}

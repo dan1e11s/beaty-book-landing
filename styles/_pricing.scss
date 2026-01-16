@@ -1,0 +1,98 @@
+.pricing {
+    background-color: $background-alt;
+
+    &__grid {
+        display: grid;
+        gap: 32px;
+        max-width: 1000px;
+        margin: 0 auto;
+
+        @media (min-width: $tablet) {
+            grid-template-columns: repeat(3, 1fr);
+            align-items: center; // Align items to center vertically
+        }
+    }
+
+    .pricing-card {
+        background: white;
+        border-radius: 16px;
+        padding: 32px;
+        border: 1px solid $border-color;
+        text-align: center;
+        position: relative;
+        transition: transform 0.3s ease;
+
+        &:hover {
+            transform: translateY(-8px);
+        }
+
+        &--popular {
+            border: 2px solid $primary-color;
+            transform: scale(1.05);
+            z-index: 2;
+            box-shadow: 0 20px 40px -10px rgba($primary-color, 0.15);
+
+            &:hover {
+                transform: scale(1.05) translateY(-8px);
+            }
+        }
+
+        .badge {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: $primary-color;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        .price {
+            font-size: 3rem;
+            font-weight: 800;
+            color: $text-color;
+            margin-bottom: 24px;
+
+            span {
+                font-size: 1rem;
+                color: $text-light;
+                font-weight: 500;
+            }
+        }
+
+        &-features {
+            margin-bottom: 32px;
+            text-align: left;
+
+            li {
+                margin-bottom: 12px;
+                color: $text-color;
+                padding-left: 24px;
+                position: relative;
+
+                &::before {
+                    content: '✔';
+                    color: $primary-color;
+                    position: absolute;
+                    left: 0;
+                    font-weight: bold;
+                }
+
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,10 @@
+.interface {
+    background-color: $background-color; // Fallback or dark background if needed, but let's stick to simple
+
+    &__screenshot {
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1);
+        border: 1px solid $border-color;
+    }
+}
